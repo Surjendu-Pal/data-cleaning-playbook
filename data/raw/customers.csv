@@ -1,0 +1,5 @@
+name,email,city,signup_date
+Asha Das, ASHA@example.com ,kolkata,2025-01-12
+Rahul Sen,rahul@example.com,asansol,2025-02-03
+Asha Das,asha@example.com,Kolkata,2025-01-12
+Mina Roy,mina@example.com,,not-a-date
